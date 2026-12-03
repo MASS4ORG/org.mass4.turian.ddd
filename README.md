@@ -2,6 +2,10 @@
 
 Designer-wired gameplay communication for Turian: events, shared variables, constants, runtime sets, listener and response assets, an input reader and asset-enum state transitions. Designers create these as assets, reference them from components and wire gameplay together without writing glue code.
 
+## Screenshots
+
+![Editing a DataAsset response in Studio with the DataAsset-driven editor and the asset browser](Brick~/Presentation/screenshot-1.png)
+
 The engine core owns the session, the dispatch broker, asset hydration and the generated component lifecycle hooks. This brick provides the designer-facing asset families. The Studio companion is `org.mass4.turian.ddd.studio`; the UI brick exposes these assets through `org.mass4.turian.ui`.
 
 ## Asset families
